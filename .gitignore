@@ -1,0 +1,8 @@
+videos/
+output/
+runs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pt
